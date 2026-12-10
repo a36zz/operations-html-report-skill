@@ -10,7 +10,7 @@ A cross-platform **Agent Skill** built on the **Open Agent Skills Standard** tha
 ## Key Capabilities
 
 - **Department-Aware Intelligence:** Automatically detects the organizational Department column (Operations, People & Culture / HR, Finance, Sales, Logistics, IT, or Customer Service) and tailors KPIs, analytical insights, and executive narratives to the corresponding domain.
-- **Executive Apple-Style Bento Grid:** Features a clean `#F8FAFC` off-white canvas, pure white `#FFFFFF` cards (`20px–24px` border radius), `1px solid #E2E8F0` hairline dividers, a glassmorphic sticky header, and crisp bilingual typography (`Tahoma` stack).
+- **Executive Style Bento Grid:** Features a clean `#F8FAFC` off-white canvas, pure white `#FFFFFF` cards (`20px–24px` border radius), `1px solid #E2E8F0` hairline dividers, a glassmorphic sticky header, and crisp bilingual typography (`Tahoma` stack).
 - **Interactive 3D & 2D Visualizations:** Powered by Apache ECharts and ECharts-GL (`bar3D` and `scatter3D` with mouse rotation, zoom, rich hover tooltips, and automatic 2D WebGL fallback), alongside status donuts, trend combo charts, department breakdowns, top/bottom performer rankings, and inline SVG KPI sparklines with staggered `cubic-bezier(0.16, 1, 0.3, 1)` motion.
 - **100% Synchronized Cross-Filtering:** Clicking any filter chip, chart bar, donut slice, 3D column, date period, or search query dynamically updates every KPI card, visualization, live insight, rule alert, and table row simultaneously.
 - **Full Bilingual & Directional Support (LTR / RTL):** Automatically detects English (`LTR`) or Arabic (`RTL`) content with an instant header toggle and strict layout overflow protection.
